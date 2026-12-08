@@ -11,3 +11,13 @@ python -m http.server 8000 --bind 127.0.0.1
 ```
 
 Visit [the local preview](http://127.0.0.1:8000/).
+
+## Try a CSS change
+
+In [style.css](style.css), change `firebrick` to `darkblue` in the `p` rule and save the file. Reload the page. The three paragraphs should change color and the heading should keep its original color.
+
+Review the edit from the repository root.
+
+```sh
+git diff -- style.css
+```
