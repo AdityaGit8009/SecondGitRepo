@@ -2,6 +2,8 @@
 
 This small Git practice repository contains a page with three example paragraphs. The [stylesheet](style.css) controls their text color.
 
+[Open the live demo on Vercel](https://adityagit-second-git-project.vercel.app)
+
 ## Local preview
 
 Open the local copy of [index.html](index.html) in your browser. If you have Python 3, you can also preview the page over HTTP by running this command from the repository root.
